@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Homenaje Personal</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Librería QR -->
+    <script src="https://cdn.rawgit.com/davidshimjs/qrcodejs/gh-pages/qrcode.min.js"></script>
+</head>
+<body>
+    <!-- Pantalla de contraseña -->
+    <div id="password-screen">
+        <h1>🔐 QUIEN SOY </h1>
+        <input type="password" id="password-input" placeholder="Ingresa la contraseña">
+        <button onclick="checkPassword()">Entrar</button>
+        <p id="error-message"></p>
+    </div>
+
+    <!-- Contenido principal -->
+    <div id="content">
+        <header>
+            <h1>🌟 Mi Homenaje Personal 🌟</h1>
+            <p>Un espacio creado con cariño para recordar momentos especiales.</p>
+        </header>
+
+        <!-- Galería de 10 imágenes -->
+        <section class="gallery">
+            <h2>📷 Galería de Fotos</h2>
+            <div class="images">
+                <!-- Cambia los src por tus imágenes -->
+                <img src="titi2.jpg" alt="Foto 1" loading="lazy">
+                <img src="titi3.jpg" alt="Foto 2" loading="lazy">
+                <img src="titi4.jpg" alt="Foto 1" loading="lazy">
+                <img src="titi3.jpg" alt="Foto 1" loading="lazy">
+                <img src="titi4.jpg" alt="Foto 1" loading="lazy">
+                <img src="titi4.jpg" alt="Foto 1" loading="lazy">
+                <!-- Agrega 8 imágenes más -->
+            </div>
+        </section>
+
+        <!-- Sección de 5 videos -->
+        <section class="videos">
+            <h2>🎬 Videos Especiales</h2>
+            <div class="video-container">
+                <!-- Cambia los src por tus videos -->
+                <video controls>
+                    <source src="titi6.mp4" type="video/mp4">
+                </video>
+                <!-- Agrega 4 videos más -->
+            </div>
+        </section>
+
+        <!-- Mensaje emotivo -->
+        <section class="message">
+            <h2>✍ Mensaje Especial</h2>
+            <p>"Aquí puedes escribir un texto emotivo, un poema o una dedicatoria..."</p>
+        </section>
+
+        <!-- Código QR -->
+        <section class="qr-section">
+            <h2>🔳 Escanea para ver </h2>
+            <div id="qr-code"></div>
+        </section>
+    </div>
+
+    <!-- Música de fondo -->
+    <audio id="bg-music" loop preload="auto">
+    <source src="titi5.mp3.mp3" type="audio/mpeg">
+    Tu navegador no soporta audio.
+</audio>
+    <div class="music-controls">
+        <button onclick="document.getElementById('bg-music').play()">▶ Play</button>
+        <button onclick="document.getElementById('bg-music').pause()">⏸ Pause</button>
+    </div>
+
+    <script src="script.js"></script>
+
+    <div class="music-controls">
+    <button onclick="document.getElementById('bg-music').play()">▶</button>
+    <button onclick="document.getElementById('bg-music').pause()">⏸</button>
+    <input 
+        type="range" 
+        min="0" 
+        max="1" 
+        step="0.01" 
+        value="0.8"
+        oninput="document.getElementById('bg-music').volume = this.value"
+    >
+</div>
+</body>
+</html>
